@@ -13,6 +13,8 @@
 		{ title: "桂枝汤", type: "经方", url: "guji.html#fang-guizhi", kw: "桂枝汤 伤寒论 经方 调和营卫 感冒 发热 汗出", desc: "群方之冠：解肌发表，调和营卫" },
 		{ title: "麻黄汤", type: "经方", url: "guji.html#fang-mahuang", kw: "麻黄汤 伤寒论 经方 无汗而喘 太阳伤寒 表实 发汗解表 宣肺平喘", desc: "辛温发汗峻剂：发汗解表，宣肺平喘" },
 		{ title: "足三里", type: "针灸", url: "guji.html#xue-zusanli", kw: "足三里 穴位 针灸 艾灸 健脾 保健 按摩", desc: "强壮保健要穴：健脾和胃，扶正培元" },
+		{ title: "决脉精要", type: "古籍", url: "guji.html#book-juemai", kw: "决脉精要 脉学 脉诊 影印 全书", desc: "脉学专著影印本，全一册 26 页，站内翻阅" },
+		{ title: "延寿神方", type: "古籍", url: "guji.html#book-yanshou", kw: "延寿神方 养生 方书 影印 全书 长寿", desc: "养生方书影印本，两册 256 页，站内翻阅" },
 		{ title: "四大经典", type: "古籍", url: "guji.html#sijing", kw: "四大经典 黄帝内经 难经 神农本草经 伤寒杂病论", desc: "中医理论体系的四大源头" },
 		{ title: "民间养生", type: "养生", url: "guji.html#minjian", kw: "民间养生 食疗 生姜红枣茶 山药粥 食养", desc: "民间日常食养之法（仅供文化了解）" },
 		{ title: "阴阳", type: "理论", url: "index.html", kw: "阴阳 阴阳平衡 对立统一", desc: "首页理论卡片：万物负阴而抱阳" },
