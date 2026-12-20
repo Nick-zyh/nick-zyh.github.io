@@ -12,6 +12,7 @@
 		{ title: "甘草", type: "药材", url: "yaocai.html#herb-gancao", kw: "甘草 调和 解毒 止咳 补脾", desc: "甘，平；补脾益气，清热解毒，调和诸药" },
 		{ title: "桂枝汤", type: "经方", url: "guji.html#fang-guizhi", kw: "桂枝汤 伤寒论 经方 调和营卫 感冒 发热 汗出", desc: "群方之冠：解肌发表，调和营卫" },
 		{ title: "麻黄汤", type: "经方", url: "guji.html#fang-mahuang", kw: "麻黄汤 伤寒论 经方 无汗而喘 太阳伤寒 表实 发汗解表 宣肺平喘", desc: "辛温发汗峻剂：发汗解表，宣肺平喘" },
+		{ title: "小柴胡汤", type: "经方", url: "guji.html#fang-chaihu", kw: "小柴胡汤 伤寒论 经方 往来寒热 少阳 半表半里 和解 但见一证便是", desc: "和解少阳：寒热往来小柴胡" },
 		{ title: "足三里", type: "针灸", url: "guji.html#xue-zusanli", kw: "足三里 穴位 针灸 艾灸 健脾 保健 按摩", desc: "强壮保健要穴：健脾和胃，扶正培元" },
 		{ title: "决脉精要", type: "古籍", url: "guji.html#book-juemai", kw: "决脉精要 脉学 脉诊 影印 全书", desc: "脉学专著影印本，全一册 26 页，站内翻阅" },
 		{ title: "延寿神方", type: "古籍", url: "guji.html#book-yanshou", kw: "延寿神方 养生 方书 影印 全书 长寿", desc: "养生方书影印本，两册 256 页，站内翻阅" },
