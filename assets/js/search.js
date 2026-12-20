@@ -19,6 +19,7 @@
 		{ title: "四大经典", type: "古籍", url: "guji.html#sijing", kw: "四大经典 黄帝内经 难经 神农本草经 伤寒杂病论", desc: "中医理论体系的四大源头" },
 		{ title: "民间养生", type: "养生", url: "guji.html#minjian", kw: "民间养生 食疗 生姜红枣茶 山药粥 食养", desc: "民间日常食养之法（仅供文化了解）" },
 		{ title: "流失海外 · 影印回归", type: "古籍", url: "guji.html#yingyin", kw: "影印回归 孤本 古本 内阁文库 敦煌 康平本 金匮玉函经 医心方 流失海外", desc: "书柜第六层：国内散佚、存世海外的古本孤本影印" },
+		{ title: "敦煌医书合辑", type: "古籍", url: "guji.html#book-dunhuang-heji", kw: "敦煌 伤寒论辨脉法 S.202 食疗本草 新修本草 灸法图 灵枢残卷 斯坦因 伯希和", desc: "藏经洞医学写本八件影印合辑，英法国家图书馆藏" },
 		{ title: "阴阳", type: "理论", url: "index.html", kw: "阴阳 阴阳平衡 对立统一", desc: "首页理论卡片：万物负阴而抱阳" },
 		{ title: "五行相生相克", type: "理论", url: "index.html", kw: "五行 木火土金水 相生 相克", desc: "首页理论卡片：五脏与五行的对应" },
 		{ title: "虚则补 · 实则泄", type: "理论", url: "index.html", kw: "虚 实 补 泄 治则 治法", desc: "首页理论卡片：基本治疗原则" },
