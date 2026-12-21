@@ -19,6 +19,7 @@
 		{ title: "四大经典", type: "古籍", url: "guji.html#sijing", kw: "四大经典 黄帝内经 难经 神农本草经 伤寒杂病论", desc: "中医理论体系的四大源头" },
 		{ title: "民间养生", type: "养生", url: "guji.html#minjian", kw: "民间养生 食疗 生姜红枣茶 山药粥 食养", desc: "民间日常食养之法（仅供文化了解）" },
 		{ title: "流失海外 · 影印回归", type: "古籍", url: "guji.html#yingyin", kw: "影印回归 孤本 古本 内阁文库 敦煌 康平本 金匮玉函经 医心方 仲景全书 流失海外", desc: "书柜第六层：国内散佚、存世海外的古本孤本影印" },
+		{ title: "医心方", type: "古籍", url: "guji.html#book-yixin", kw: "医心方 丹波康赖 半井家本 安政影刻 影印 隋唐医籍", desc: "984年丹波康赖辑隋唐以前医籍204种，安政影刻本1564页四册影印" },
 		{ title: "仲景全书", type: "古籍", url: "guji.html#book-zhongjing-quanshu", kw: "仲景全书 赵开美 宋本 伤寒论 金匮要略 内阁文库 影印 张仲景", desc: "明赵开美汇刻仲景书，内阁文库藏本十册 635 页影印，站内翻阅" },
 		{ title: "敦煌医书合辑", type: "古籍", url: "guji.html#book-dunhuang-heji", kw: "敦煌 伤寒论辨脉法 S.202 食疗本草 新修本草 灸法图 灵枢残卷 斯坦因 伯希和", desc: "藏经洞医学写本八件影印合辑，英法国家图书馆藏" },
 		{ title: "阴阳", type: "理论", url: "index.html", kw: "阴阳 阴阳平衡 对立统一", desc: "首页理论卡片：万物负阴而抱阳" },
