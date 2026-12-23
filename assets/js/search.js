@@ -34,6 +34,7 @@
 		{ title: "仲景全书", type: "古籍", url: "guji.html#book-zhongjing-quanshu", kw: "仲景全书 赵开美 宋本 伤寒论 金匮要略 内阁文库 影印 张仲景", desc: "明赵开美汇刻仲景书，内阁文库藏本十册 635 页影印，站内翻阅" },
 		{ title: "敦煌医书合辑", type: "古籍", url: "guji.html#book-dunhuang-heji", kw: "敦煌 伤寒论辨脉法 S.202 食疗本草 新修本草 灸法图 灵枢残卷 斯坦因 伯希和", desc: "藏经洞医学写本八件影印合辑，英法国家图书馆藏" },
 		{ title: "敦煌医书合辑·第二辑", type: "古籍", url: "guji.html#book-dunhuang-heji-2", kw: "敦煌 医书合辑 第二辑 五藏论 平脉略例 备急单验药方 脉书 S.5614 S.1468 斯坦因 影印", desc: "英藏敦煌医药写卷十二件影印合辑，英国国家图书馆藏" },
+		{ title: "敦煌医书合辑·第三辑", type: "古籍", url: "guji.html#book-dunhuang-heji-3", kw: "敦煌 医书合辑 第三辑 唐人选方 玄感脉经 删繁方 辟谷 治病药名 伯希和 斯坦因 影印", desc: "英法敦煌医药写卷三十八件影印合辑，英法国家图书馆藏" },
 		{ title: "阴阳", type: "理论", url: "index.html", kw: "阴阳 阴阳平衡 对立统一", desc: "首页理论卡片：万物负阴而抱阳" },
 		{ title: "五行相生相克", type: "理论", url: "index.html", kw: "五行 木火土金水 相生 相克", desc: "首页理论卡片：五脏与五行的对应" },
 		{ title: "虚则补 · 实则泄", type: "理论", url: "index.html", kw: "虚 实 补 泄 治则 治法", desc: "首页理论卡片：基本治疗原则" },
