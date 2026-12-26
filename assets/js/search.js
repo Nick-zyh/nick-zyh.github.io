@@ -4,6 +4,7 @@
 		{ title: "AI 智能问诊", type: "功能", url: "https://docs.google.com/forms/d/e/1FAIpQLSd2BiUrU1f3hgsg5mBQ8t5VlSSggniOidL--pR0ziH0aRsrKA/viewform", kw: "问诊 辨证 症状 咨询 舌苔 睡眠 胃口", desc: "填写症状问卷，AI 辨证分析后联系您给出建议" },
 		{ title: "上古天真论（黄帝内经 · 素问）", type: "古籍", url: "guji.html", kw: "黄帝内经 素问 上古天真论 养生 治未病 法于阴阳 食饮有节 起居有常 百岁", desc: "原文节选与白话解读：古人为何能度百岁乃去" },
 		{ title: "四气调神大论 · 冬藏（黄帝内经 · 素问）", type: "古籍", url: "guji.html#dongcang", kw: "冬至 冬藏 四气调神大论 黄帝内经 素问 早卧晚起 闭藏 冬季养生 养藏", desc: "冬三月，此谓闭藏：顺应冬气的养藏之道" },
+		{ title: "九九消寒图", type: "养生", url: "xiaohan.html", kw: "九九消寒 数九 冬至 消寒图 梅花 一九二九不出手 冬季养生 冬藏", desc: "冬至起数九八十一天，一天染一瓣梅，每日自动点亮" },
 		{ title: "人参", type: "药材", url: "yaocai.html#herb-renshen", kw: "人参 补气 元气 大补元气 疲劳 脾肺", desc: "甘、微苦，微温；大补元气，补脾益肺" },
 		{ title: "黄芪", type: "药材", url: "yaocai.html#herb-huangqi", kw: "黄芪 补气 固表 止汗 出汗 利水", desc: "甘，微温；补气升阳，固表止汗" },
 		{ title: "当归", type: "药材", url: "yaocai.html#herb-danggui", kw: "当归 补血 活血 调经 月经 润肠", desc: "甘、辛，温；补血活血，调经止痛" },
