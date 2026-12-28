@@ -2100,3 +2100,37 @@ input, select, textarea {
 		border-top: solid 1px rgba(255, 255, 255, 0.18);
 		border-bottom: solid 1px rgba(0, 0, 0, 0.25);
 	}
+
+/* Header fix (custom, 2026-12-28): traditional KaiTi logo/nav, no overlap with 8 nav items.
+   Template positioned logo left / nav right absolutely with nav margin-left:60px, which
+   overflowed the 1200px container once nav grew to 8 items. Sizes below keep
+   logo + nav within container at 1280 and 1024 widths. */
+#header h1 {
+	font-size: 2em;
+	font-family: KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
+	white-space: nowrap;
+}
+
+#header nav a {
+	font-size: 1.05em;
+	margin-left: 22px;
+	font-family: KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
+	white-space: nowrap;
+}
+
+#titleBar .title, #navPanel .link {
+	font-family: KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
+}
+
+@media screen and (max-width: 1280px) {
+
+	#header h1 {
+		font-size: 1.8em;
+	}
+
+	#header nav a {
+		font-size: 1em;
+		margin-left: 16px;
+	}
+
+}
