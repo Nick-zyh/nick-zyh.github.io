@@ -41,7 +41,6 @@
 										<a href="guji.html">中醫古籍</a>
 										<a href="yaocai.html">中草藥材</a>
 										<a href="xiaohan.html">九九消寒</a>
-									<a href="meiri.html">每日一方</a>
 										<a href="account.html">登錄/註冊</a>
 										<a href="search.html">搜索</a>
 									</nav>
@@ -177,15 +176,15 @@
 								<!-- Box #3 -->
 									<section>
 										<header>
-											<h2>从哪里开始</h2>
-											<h3>三步认识自己的体质</h3>
+											<h2><a href="meiri.html">每日一方 · 时令养生</a></h2>
+											<h3>每天一则经方，一道时令菜</h3>
 										</header>
 										<ul class="check-list">
-											<li>先做一次<a href="tizhi.html">体质测试</a>，看九种体质的得分与主体质</li>
-											<li>对照结果页的饮食、起居、运动、情志建议，先从一两件小事改起</li>
-											<li>想深入了解，再去<a href="guji.html">古籍</a>与<a href="yaocai.html">药材</a>页查原文和出处</li>
+											<li>今日经方：<a href="meiri.html" id="home-meiri-fang">……</a></li>
+											<li>今日时令菜：<a href="meiri.html" id="home-meiri-cai">……</a></li>
+											<li>30 则内容池按日期自动轮换，明天打开又是新的一则</li>
 										</ul>
-										<p>如有明显不适，请及时就医；本站内容仅供学习参考。</p>
+										<p><a href="meiri.html">看今日全文 →</a>　经方仅供学习参考，切勿自行抓药；身体不适请及时就医。</p>
 									</section>
 
 							</div>
@@ -261,6 +260,18 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+		<script>
+			// 首页每日一方格：与 meiri.html 相同内容池标题与轮换算法
+			(function () {
+				var FANG = ["桂枝汤", "麻黄汤", "葛根汤", "小青龙汤", "大青龙汤", "麻黄杏仁甘草石膏汤", "桂枝加厚朴杏子汤", "小柴胡汤", "大柴胡汤", "白虎汤", "大承气汤", "小承气汤", "调胃承气汤", "五苓散", "猪苓汤", "真武汤", "四逆汤", "理中丸", "小建中汤", "炙甘草汤", "半夏泻心汤", "黄连阿胶汤", "乌梅丸", "吴茱萸汤", "茵陈蒿汤", "当归四逆汤", "栀子豉汤", "八味肾气丸", "瓜蒌薤白白酒汤", "苓桂术甘汤"];
+				var CAI = ["当归生姜羊肉汤", "白菜豆腐汤", "山药排骨汤", "莲藕花生排骨汤", "黑豆核桃粥", "红枣桂圆小米粥", "腊八粥", "南瓜小米粥", "板栗烧鸡", "胡萝卜炖牛肉", "冬笋炒肉片", "菠菜猪肝汤", "鲫鱼豆腐汤", "乌鸡枸杞汤", "老鸭萝卜汤", "银耳莲子羹", "冰糖炖雪梨", "生姜红枣茶", "葱白生姜水", "酒酿鸡蛋", "黑芝麻糊", "山药红枣糕", "桂花糯米藕", "芋头排骨煲", "香菇鸡汤", "萝卜炖羊肉", "酸菜白肉锅", "羊肉萝卜饺子", "韭菜盒子", "番茄牛腩煲"];
+				var now = new Date();
+				var dayIndex = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+				function pick(pool) { return pool[((dayIndex % pool.length) + pool.length) % pool.length]; }
+				document.getElementById("home-meiri-fang").textContent = pick(FANG);
+				document.getElementById("home-meiri-cai").textContent = pick(CAI);
+			})();
+		</script>
 
 	</body>
 </html>
