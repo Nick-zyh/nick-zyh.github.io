@@ -157,8 +157,7 @@
 					{ n: "番茄牛腩煲", i: "牛腩500克、番茄3个、土豆1个、姜片、生抽、盐。", z: "牛腩焯水炖1小时，番茄炒出汁同炖，下土豆块炖20分钟。酸甜开胃，汤汁拌饭。", s: "气血不足、食欲差的人。", j: "牛肉燥热，上火时暂缓；痛风患者适量。" }
 				];
 				var now = new Date();
-				var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-				var dayIndex = Math.floor(today.getTime() / 86400000);
+				var dayIndex = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
 				function pick(pool) { return pool[((dayIndex % pool.length) + pool.length) % pool.length]; }
 				var f = pick(FANG), c = pick(CAI);
 				var week = ["日", "一", "二", "三", "四", "五", "六"][now.getDay()];
