@@ -1,4 +1,5 @@
 @import url("https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz:400,300,200");
+@import url("https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-bold.css");
 
 /*
 	Halcyonic by HTML5 UP
@@ -2106,31 +2107,42 @@ input, select, textarea {
    overflowed the 1200px container once nav grew to 8 items. Sizes below keep
    logo + nav within container at 1280 and 1024 widths. */
 #header h1 {
-	font-size: 2em;
-	font-family: KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
+	font-size: 2.2em;
+	font-weight: 700;
+	font-family: "LXGW WenKai", KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
 	white-space: nowrap;
 }
 
 #header nav a {
-	font-size: 1.05em;
-	margin-left: 22px;
-	font-family: KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
+	font-size: 1.15em;
+	font-weight: 700;
+	margin-left: 18px;
+	font-family: "LXGW WenKai", KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
 	white-space: nowrap;
 }
 
 #titleBar .title, #navPanel .link {
-	font-family: KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
+	font-weight: 700;
+	font-family: "LXGW WenKai", KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
+}
+
+#titleBar .title {
+	font-size: 1.3em;
+}
+
+#navPanel .link {
+	font-size: 1.35em;
 }
 
 @media screen and (max-width: 1280px) {
 
 	#header h1 {
-		font-size: 1.8em;
+		font-size: 2em;
 	}
 
 	#header nav a {
-		font-size: 1em;
-		margin-left: 16px;
+		font-size: 1.1em;
+		margin-left: 12px;
 	}
 
 }
