@@ -1,5 +1,6 @@
 @import url("https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz:400,300,200");
 @import url("https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-bold.css");
+@import url("https://fonts.googleapis.com/css2?family=Yuji+Boku&display=swap");
 
 /*
 	Halcyonic by HTML5 UP
@@ -2107,9 +2108,9 @@ input, select, textarea {
    overflowed the 1200px container once nav grew to 8 items. Sizes below keep
    logo + nav within container at 1280 and 1024 widths. */
 #header h1 {
-	font-size: 2.2em;
-	font-weight: 700;
-	font-family: "LXGW WenKai", KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
+	font-size: 2.6em;
+	font-weight: 400;
+	font-family: "Yuji Boku", "LXGW WenKai", KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
 	white-space: nowrap;
 }
 
@@ -2127,7 +2128,9 @@ input, select, textarea {
 }
 
 #titleBar .title {
-	font-size: 1.3em;
+	font-size: 1.55em;
+	font-weight: 400;
+	font-family: "Yuji Boku", "LXGW WenKai", KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
 }
 
 #navPanel .link {
@@ -2137,7 +2140,7 @@ input, select, textarea {
 @media screen and (max-width: 1280px) {
 
 	#header h1 {
-		font-size: 2em;
+		font-size: 2.35em;
 	}
 
 	#header nav a {
