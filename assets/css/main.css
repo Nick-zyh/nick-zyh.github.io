@@ -2130,21 +2130,27 @@ input, select, textarea {
 	height: 150px;
 }
 
+/* Flex row: left logo and right nav each vertically centred in green band */
+#header > .container > .row > .col-12 {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	min-height: 150px;
+}
+
 #header h1 {
-	position: absolute;
-	left: 0;
-	top: 23px;
-	bottom: auto;
+	position: static;
 	margin: 0;
 	padding: 0;
 	font-size: 0;
 	line-height: 0;
+	flex: 0 0 auto;
 }
 
 #header nav {
-	bottom: auto;
-	top: 50%;
-	transform: translateY(-50%);
+	position: static;
+	transform: none;
+	flex: 0 0 auto;
 }
 
 #header h1 a img {
@@ -2187,9 +2193,8 @@ input, select, textarea {
 		height: 132px;
 	}
 
-	#header h1 {
-		top: 22px;
-		bottom: auto;
+	#header > .container > .row > .col-12 {
+		min-height: 132px;
 	}
 
 	#header h1 a img {
