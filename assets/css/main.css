@@ -1,15 +1,6 @@
 @import url("https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz:400,300,200");
 @import url("https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-bold.css");
 
-@font-face {
-	font-family: "Kouzan Sousyo Logo";
-	src: url("../fonts/kouzan-sousyo-logo.woff2") format("woff2");
-	font-weight: 400;
-	font-style: normal;
-	font-display: swap;
-}
-
-
 /*
 	Halcyonic by HTML5 UP
 	html5up.net | @ajlkn
@@ -2111,15 +2102,18 @@ input, select, textarea {
 		border-bottom: solid 1px rgba(0, 0, 0, 0.25);
 	}
 
-/* Header fix (custom, 2026-12-28): traditional KaiTi logo/nav, no overlap with 8 nav items.
-   Template positioned logo left / nav right absolutely with nav margin-left:60px, which
-   overflowed the 1200px container once nav grew to 8 items. Sizes below keep
-   logo + nav within container at 1280 and 1024 widths. */
+/* Header fix (custom, 2026-12-28/29): nav in traditional KaiTi bold; site name is
+   Zhu's chosen wild-cursive calligraphy image (transparent PNG, 古 enlarged).
+   Logo image 190px wide at 64px tall + nav ~644px stays within the 1200px
+   container at 1280 and the 984px container at 1024. */
 #header h1 {
-	font-size: 2.6em;
-	font-weight: 400;
-	font-family: "Kouzan Sousyo Logo", "LXGW WenKai", KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
-	white-space: nowrap;
+	line-height: 0;
+}
+
+#header h1 a img {
+	display: block;
+	height: 64px;
+	width: auto;
 }
 
 #header nav a {
@@ -2135,10 +2129,10 @@ input, select, textarea {
 	font-family: "LXGW WenKai", KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
 }
 
-#titleBar .title {
-	font-size: 1.55em;
-	font-weight: 400;
-	font-family: "Kouzan Sousyo Logo", "LXGW WenKai", KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
+#titleBar .title img {
+	height: 40px;
+	width: auto;
+	vertical-align: middle;
 }
 
 #navPanel .link {
@@ -2147,8 +2141,8 @@ input, select, textarea {
 
 @media screen and (max-width: 1280px) {
 
-	#header h1 {
-		font-size: 2.35em;
+	#header h1 a img {
+		height: 58px;
 	}
 
 	#header nav a {
