@@ -2123,17 +2123,17 @@ input, select, textarea {
 
 #header > .container {
 	position: relative;
-	min-height: 130px;
+	min-height: 150px;
 }
 
 .subpage #header > .container {
-	height: 130px;
+	height: 150px;
 }
 
 #header h1 {
 	position: absolute;
 	left: 0;
-	top: 13px;
+	top: 23px;
 	bottom: auto;
 	margin: 0;
 	padding: 0;
@@ -2180,15 +2180,15 @@ input, select, textarea {
 
 	/* Logo 88px centred: green = 12 + 88 + 12 = 112px. */
 	#header > .container {
-		min-height: 112px;
+		min-height: 132px;
 	}
 
 	.subpage #header > .container {
-		height: 112px;
+		height: 132px;
 	}
 
 	#header h1 {
-		top: 12px;
+		top: 22px;
 		bottom: auto;
 	}
 
