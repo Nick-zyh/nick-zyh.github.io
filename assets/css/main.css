@@ -2104,15 +2104,26 @@ input, select, textarea {
 
 /* Header fix (custom, 2026-12-28/29): nav in traditional KaiTi bold; site name is
    Zhu's chosen wild-cursive calligraphy image (transparent PNG, 古 enlarged).
-   Logo image 190px wide at 64px tall + nav ~644px stays within the 1200px
-   container at 1280 and the 984px container at 1024. */
+   Logo enlarged 2026-12-29 per Zhu (at least 6 sizes up): 356px wide at 120px
+   tall + nav ~644px = ~1000px within the 1200px container; at <=1280px logo
+   309x104 + nav ~579px = ~888px within the 984px container at 1024.
+   Header container raised 155px -> 195px so the 120px logo (bottom:35px)
+   is not clipped. */
+#header > .container {
+	min-height: 195px;
+}
+
+.subpage #header > .container {
+	height: 195px;
+}
+
 #header h1 {
 	line-height: 0;
 }
 
 #header h1 a img {
 	display: block;
-	height: 64px;
+	height: 120px;
 	width: auto;
 }
 
@@ -2130,7 +2141,7 @@ input, select, textarea {
 }
 
 #titleBar .title img {
-	height: 40px;
+	height: 64px;
 	width: auto;
 	vertical-align: middle;
 }
@@ -2142,12 +2153,33 @@ input, select, textarea {
 @media screen and (max-width: 1280px) {
 
 	#header h1 a img {
-		height: 58px;
+		height: 104px;
 	}
 
 	#header nav a {
 		font-size: 1.1em;
 		margin-left: 12px;
+	}
+
+}
+
+/* Mobile title bar raised to fit the 64px logo image (was 44px). */
+@media screen and (max-width: 980px) {
+
+	#page-wrapper {
+		padding-top: 76px;
+	}
+
+	#titleBar {
+		height: 76px;
+	}
+
+	#titleBar .title {
+		line-height: 76px;
+	}
+
+	#titleBar .toggle {
+		height: 76px;
 	}
 
 }
