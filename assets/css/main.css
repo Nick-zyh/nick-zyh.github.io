@@ -2108,10 +2108,11 @@ input, select, textarea {
    tall + nav ~644px = ~1000px within the 1200px container; at <=1280px logo
    309x104 + nav ~579px = ~888px within the 984px container at 1024.
    Green header tightened 2026-12-29 per Zhu, then narrowed another
-   1cm (~38px). Logo then shifted down 3mm (~11px) per Zhu
-   2026-12-29: top:19px desktop / 17px at <=1280px, green grown
-   by the same ~11px (131px / 113px) so the bottom ink margin
-   (~8px) is kept and nothing touches the lower edge.
+   1cm (~38px). Per Zhu 2026-12-29 the whole header row is
+   vertically centred in the green band: logo top:13px with
+   green 130px desktop (13+104+13), top:12px / green 112px at
+   <=1280px (12+88+12), symmetric top/bottom margins; nav
+   already centred via top:50% translateY(-50%).
    Positioning pinned explicitly
    (container relative, h1 absolute, font-size/line-height 0) so no
    template rule can offset it. Nav centred. */
@@ -2122,17 +2123,17 @@ input, select, textarea {
 
 #header > .container {
 	position: relative;
-	min-height: 131px;
+	min-height: 130px;
 }
 
 .subpage #header > .container {
-	height: 131px;
+	height: 130px;
 }
 
 #header h1 {
 	position: absolute;
 	left: 0;
-	top: 19px;
+	top: 13px;
 	bottom: auto;
 	margin: 0;
 	padding: 0;
@@ -2177,17 +2178,17 @@ input, select, textarea {
 
 @media screen and (max-width: 1280px) {
 
-	/* Logo 88px shifted down ~9px: green = 88 + 17 + 8 = 113px. */
+	/* Logo 88px centred: green = 12 + 88 + 12 = 112px. */
 	#header > .container {
-		min-height: 113px;
+		min-height: 112px;
 	}
 
 	.subpage #header > .container {
-		height: 113px;
+		height: 112px;
 	}
 
 	#header h1 {
-		top: 17px;
+		top: 12px;
 		bottom: auto;
 	}
 
@@ -2202,8 +2203,8 @@ input, select, textarea {
 
 }
 
-/* Mobile title bar: logo 48px shifted down ~9px like desktop;
-   green 64 -> 73px so the bottom margin is kept. */
+/* Mobile title bar: logo 48px centred in 73px green
+   (12.5px top/bottom margins via line-height). */
 @media screen and (max-width: 980px) {
 
 	#page-wrapper {
@@ -2215,11 +2216,7 @@ input, select, textarea {
 	}
 
 	#titleBar .title {
-		line-height: 64px;
-	}
-
-	#titleBar .title img {
-		transform: translateY(9px);
+		line-height: 73px;
 	}
 
 	#titleBar .toggle {
