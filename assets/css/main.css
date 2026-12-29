@@ -2107,26 +2107,35 @@ input, select, textarea {
    Logo enlarged 2026-12-29 per Zhu (at least 6 sizes up): 356px wide at 120px
    tall + nav ~644px = ~1000px within the 1200px container; at <=1280px logo
    309x104 + nav ~579px = ~888px within the 984px container at 1024.
-   Green header tightened 2026-12-29 per Zhu: only 5mm (~19px) above and
-   below the 古 character. Bottom-offset positioning rendered with the
-   ink touching the top edge, so the logo is placed with an explicit
-   top:19px and the green container is image height + 19 + 19
-   (120+38=158px desktop, 104+38=142px at <=1280px); ink sits ~2px
-   inside the image, giving ~21px visible margin top and bottom.
-   Logo size unchanged. Nav centred. */
+   Green header tightened 2026-12-29 per Zhu, then narrowed another
+   1cm (~38px): green 120px desktop / 104px at <=1280px, logo
+   104px / 88px, explicit top:8px so ink clears top and bottom by
+   ~9px each, symmetric, no clipping. Positioning pinned explicitly
+   (container relative, h1 absolute, font-size/line-height 0) so no
+   template rule can offset it. Nav centred. */
+#header {
+	margin: 0;
+	padding: 0;
+}
+
 #header > .container {
-	min-height: 158px;
+	position: relative;
+	min-height: 120px;
 }
 
 .subpage #header > .container {
-	height: 158px;
+	height: 120px;
 }
 
 #header h1 {
-	line-height: 0;
-	top: 19px;
+	position: absolute;
+	left: 0;
+	top: 8px;
 	bottom: auto;
 	margin: 0;
+	padding: 0;
+	font-size: 0;
+	line-height: 0;
 }
 
 #header nav {
@@ -2137,7 +2146,7 @@ input, select, textarea {
 
 #header h1 a img {
 	display: block;
-	height: 120px;
+	height: 104px;
 	width: auto;
 }
 
@@ -2155,7 +2164,7 @@ input, select, textarea {
 }
 
 #titleBar .title img {
-	height: 64px;
+	height: 48px;
 	width: auto;
 	vertical-align: middle;
 }
@@ -2166,22 +2175,22 @@ input, select, textarea {
 
 @media screen and (max-width: 1280px) {
 
-	/* Logo 104px: green = 104 + 19 + 19 = 142px, explicit top:19px. */
+	/* Logo 88px: green = 88 + 8 + 8 = 104px, explicit top:8px. */
 	#header > .container {
-		min-height: 142px;
+		min-height: 104px;
 	}
 
 	.subpage #header > .container {
-		height: 142px;
+		height: 104px;
 	}
 
 	#header h1 {
-		top: 19px;
+		top: 8px;
 		bottom: auto;
 	}
 
 	#header h1 a img {
-		height: 104px;
+		height: 88px;
 	}
 
 	#header nav a {
@@ -2191,32 +2200,32 @@ input, select, textarea {
 
 }
 
-/* Mobile title bar: logo 64px, green = 64 + 19 + 19 = 102px
-   (5mm above/below, same rule as desktop; logo centred by line-height). */
+/* Mobile title bar: logo 48px, green = 48 + 8 + 8 = 64px
+   (narrowed 1cm like desktop; logo centred by line-height). */
 @media screen and (max-width: 980px) {
 
 	#page-wrapper {
-		padding-top: 102px;
+		padding-top: 64px;
 	}
 
 	#titleBar {
-		height: 102px;
+		height: 64px;
 	}
 
 	#titleBar .title {
-		line-height: 102px;
+		line-height: 64px;
 	}
 
 	#titleBar .toggle {
-		height: 102px;
+		height: 64px;
 	}
 
 	#titleBar .toggle:before {
-		top: 36px;
+		top: 17px;
 	}
 
 	#titleBar .toggle:after {
-		top: 36px;
+		top: 17px;
 	}
 
 }
