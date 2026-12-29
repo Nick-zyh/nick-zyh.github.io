@@ -2108,23 +2108,25 @@ input, select, textarea {
    tall + nav ~644px = ~1000px within the 1200px container; at <=1280px logo
    309x104 + nav ~579px = ~888px within the 984px container at 1024.
    Green header tightened 2026-12-29 per Zhu: only 5mm (~19px) above and
-   below the 古 character. Measured ink of 古 in logo-kuangcao.png
-   (1000x337): y 5..326, i.e. 322/337 of image height. At 120px display
-   古 is ~115px tall with ~2px ink offset from image top, so the green
-   container is 115 + 19 + 19 = 153px and the image sits 17px from the
-   top (bottom:16px). All other ink (中 long stroke, red seal) ends at
-   y<=331, inside the image, so nothing is clipped. Nav centred. */
+   below the 古 character. Bottom-offset positioning rendered with the
+   ink touching the top edge, so the logo is placed with an explicit
+   top:19px and the green container is image height + 19 + 19
+   (120+38=158px desktop, 104+38=142px at <=1280px); ink sits ~2px
+   inside the image, giving ~21px visible margin top and bottom.
+   Logo size unchanged. Nav centred. */
 #header > .container {
-	min-height: 153px;
+	min-height: 158px;
 }
 
 .subpage #header > .container {
-	height: 153px;
+	height: 158px;
 }
 
 #header h1 {
 	line-height: 0;
-	bottom: 16px;
+	top: 19px;
+	bottom: auto;
+	margin: 0;
 }
 
 #header nav {
@@ -2164,17 +2166,18 @@ input, select, textarea {
 
 @media screen and (max-width: 1280px) {
 
-	/* Logo 104px: 古 ~99px tall, green = 99 + 19 + 19 = 137px. */
+	/* Logo 104px: green = 104 + 19 + 19 = 142px, explicit top:19px. */
 	#header > .container {
-		min-height: 137px;
+		min-height: 142px;
 	}
 
 	.subpage #header > .container {
-		height: 137px;
+		height: 142px;
 	}
 
 	#header h1 {
-		bottom: 15px;
+		top: 19px;
+		bottom: auto;
 	}
 
 	#header h1 a img {
@@ -2188,32 +2191,32 @@ input, select, textarea {
 
 }
 
-/* Mobile title bar: logo 64px, 古 ~61px tall, green = 61 + 19 + 19 = 99px
-   (5mm above/below 古, same rule as desktop; logo centred by line-height). */
+/* Mobile title bar: logo 64px, green = 64 + 19 + 19 = 102px
+   (5mm above/below, same rule as desktop; logo centred by line-height). */
 @media screen and (max-width: 980px) {
 
 	#page-wrapper {
-		padding-top: 99px;
+		padding-top: 102px;
 	}
 
 	#titleBar {
-		height: 99px;
+		height: 102px;
 	}
 
 	#titleBar .title {
-		line-height: 99px;
+		line-height: 102px;
 	}
 
 	#titleBar .toggle {
-		height: 99px;
+		height: 102px;
 	}
 
 	#titleBar .toggle:before {
-		top: 34px;
+		top: 36px;
 	}
 
 	#titleBar .toggle:after {
-		top: 34px;
+		top: 36px;
 	}
 
 }
