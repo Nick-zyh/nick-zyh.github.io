@@ -2145,6 +2145,7 @@ input, select, textarea {
 	font-size: 0;
 	line-height: 0;
 	flex: 0 0 auto;
+	transform: translateY(14px);
 }
 
 #header nav {
