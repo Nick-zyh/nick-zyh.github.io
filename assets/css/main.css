@@ -1,6 +1,14 @@
 @import url("https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz:400,300,200");
 @import url("https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-bold.css");
-@import url("https://fonts.googleapis.com/css2?family=Yuji+Boku&display=swap");
+
+@font-face {
+	font-family: "Kouzan Sousyo Logo";
+	src: url("../fonts/kouzan-sousyo-logo.woff2") format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
 
 /*
 	Halcyonic by HTML5 UP
@@ -2110,7 +2118,7 @@ input, select, textarea {
 #header h1 {
 	font-size: 2.6em;
 	font-weight: 400;
-	font-family: "Yuji Boku", "LXGW WenKai", KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
+	font-family: "Kouzan Sousyo Logo", "LXGW WenKai", KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
 	white-space: nowrap;
 }
 
@@ -2130,7 +2138,7 @@ input, select, textarea {
 #titleBar .title {
 	font-size: 1.55em;
 	font-weight: 400;
-	font-family: "Yuji Boku", "LXGW WenKai", KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
+	font-family: "Kouzan Sousyo Logo", "LXGW WenKai", KaiTi, STKaiti, "楷体", "標楷體", DFKai-SB, serif;
 }
 
 #navPanel .link {
